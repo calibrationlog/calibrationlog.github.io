@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free calibration log template with automatic due dates — Calibration Log</title>
+<meta name="description" content="A free Excel calibration register template: 200 rows, due dates calculated from the interval, overdue in red, a record sheet to print, and an example sheet.">
+<link rel="canonical" href="https://calibration-log.pages.dev/template">
+<style>
+:root{--bg:#0b1220;--panel:#131c2e;--ink:#f4f6fb;--muted:#9fb0c9;--accent:#3fa9f5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:56px 22px 80px}
+h1{font-size:36px;line-height:1.15;margin:0 0 16px}
+h2{font-size:23px;margin:40px 0 12px}
+p{color:var(--muted);margin:0 0 14px}
+strong{color:var(--ink)}
+a{color:var(--accent)}
+.cta{display:inline-block;margin:10px 0 6px;background:var(--accent);color:#04121f;font-weight:700;padding:14px 22px;border-radius:10px;text-decoration:none}
+.note{font-size:14px;color:#7d8ea6}
+.card{background:var(--panel);border:1px solid #1e2a42;border-radius:14px;padding:20px 22px;margin:24px 0}
+ol,ul{color:var(--muted);padding-left:22px}
+li{margin:8px 0}
+footer{margin-top:56px;padding-top:20px;border-top:1px solid #1e2a42;color:#5f7590;font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Free calibration log template with automatic due dates</h1>
+<p>A calibration audit rarely fails on the certificates. It fails on the register: a gauge in the rack that never made it onto the list, or a due date that was typed by hand and quietly went wrong.</p>
+<p>This is a working register you can use today. It is an Excel file, it opens in Excel, LibreOffice and Google Sheets, and the due dates calculate themselves.</p>
+<a class="cta" href="/Calibration-Log-Template.xlsx">Download the free template</a>
+<p class="note">One .xlsx file, no email needed, no sign-up.</p>
+
+<h2>What is in the file</h2>
+<p>Four sheets.</p>
+<div class="card">
+<p><strong>Register.</strong> Two hundred rows ready to fill. For each instrument you type the control number, description, interval and last calibration date, and the next due date, days left and status calculate for every row.</p>
+<p><strong>Example.</strong> Nine instruments already filled in, so you can see what overdue, due soon, out for calibration and retired look like before you start.</p>
+<p><strong>How to use.</strong> The five fields an auditor asks for, and the one rule that keeps the register correct.</p>
+<p><strong>Summary.</strong> How many instruments are overdue, how many are due in the next thirty days, and how many are out for calibration.</p>
+</div>
+
+<h2>The five fields an auditor asks for</h2>
+<ol>
+<li>Control number. One per instrument, unique, and written on the instrument itself, so a gauge in the rack can be matched to a row.</li>
+<li>Description. Make, model, serial, and what it measures. Enough that the auditor can find the physical item.</li>
+<li>Calibration interval, in months. This is the number your quality system promises.</li>
+<li>Last calibration date and certificate number. If there is no certificate, there was no calibration.</li>
+<li>Next due date. Calculated, never typed.</li>
+</ol>
+
+<h2>The one rule</h2>
+<p>The next due date is the last date plus the interval, and the sheet does the arithmetic.</p>
+<p>It sounds too small to matter. It is the whole thing. A register that holds two hundred gauges with hand-typed due dates will drift, because someone copies a date from last year's sheet, or a row gets dragged and the date goes with it. Once a due date is wrong, the gauge either comes off the line early for no reason or stays in use after its calibration expired. Only one of those two shows up in an audit.</p>
+
+<h2>Why the status column is coloured</h2>
+<p>The status column reads the days left and shows one of three things: OVERDUE, DUE SOON for anything due within thirty days, or OK. The colour is there so that opening the sheet answers the only question you actually have, which is what needs attention this week.</p>
+<p>There is also an override column with three values: out for calibration, reference only, retired. Without it, a retired gauge sits in the register as permanently overdue and eventually everyone learns to ignore the red. With it, the red means something.</p>
+
+<h2>Where the spreadsheet stops</h2>
+<p>A spreadsheet only works if someone opens it.</p>
+<p>A gauge can pass its due date on a Tuesday and nobody notices until the auditor asks for the register in March. The file was correct. It was just closed.</p>
+<p><a href="/">Calibration Log</a> is an offline Android app that keeps the same register on a phone, calculates the same due dates, and shows which gauges are overdue when you open it. No account, no subscription, and the app has no internet permission at all, so the register cannot leave the phone.</p>
+<p>If you want the register as a document, take the template. If you want it to be in someone's pocket, that is what the app is for.</p>
+
+<h2>The ISO 9001 wording, if you need it</h2>
+<p>Clause 7.1.5 requires measuring equipment to be identified so that its status can be determined, and to be calibrated or verified at specified intervals against traceable standards. A register with a calculated due date and a visible status is the simplest evidence of both, and it is what an auditor will ask to see first.</p>
+
+<a class="cta" href="/Calibration-Log-Template.xlsx">Download the free template</a>
+
+<footer>
+<p>Calibration Log — an Android app for small machine shops and inspection benches. <a href="/">What the app does</a>.</p>
+</footer>
+</div>
+</body>
+</html>

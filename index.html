@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calibration Log — the gauge calibration register for small shops</title>
+<meta name="description" content="An offline Android app that keeps the calibration register for every gauge: last calibration, interval, computed due date, status and one certificate per instrument. $79 once, no subscription.">
+<style>
+:root{--bg:#0b1220;--panel:#131c2e;--ink:#f4f6fb;--muted:#9fb0c9;--accent:#3fa9f5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:56px 22px 80px}
+h1{font-size:40px;line-height:1.15;margin:0 0 14px}
+h2{font-size:24px;margin:44px 0 12px}
+p{color:var(--muted);margin:0 0 14px}
+strong{color:var(--ink)}
+.lead{font-size:20px;color:var(--ink)}
+.cta{display:inline-block;margin:18px 0 6px;background:var(--accent);color:#04121f;font-weight:700;padding:14px 22px;border-radius:10px;text-decoration:none}
+.note{font-size:14px;color:#7d8ea6}
+ul{color:var(--muted);padding-left:20px}
+li{margin:6px 0}
+.card{background:var(--panel);border:1px solid #1e2a42;border-radius:14px;padding:22px;margin:26px 0}
+img{max-width:100%;border-radius:12px;display:block;margin:26px 0}
+.limits{border-left:3px solid #f5a03f;padding-left:16px}
+footer{margin-top:56px;color:#5f7590;font-size:14px}
+p a{color:var(--accent)}
+.tpl{border-left:3px solid var(--accent);background:var(--panel);border-radius:12px;padding:16px 18px;margin:28px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>The gauge calibration register for small shops</h1>
+<p class="lead">Every instrument, its last calibration, its interval, and the date it is next due — on one screen, offline, on the phone in your pocket.</p>
+<a class="cta" href="https://payhip.com/b/XY973">Get Calibration Log — $79 once</a>
+<p class="note">Android APK. No account, no subscription, no internet permission.</p>
+
+<img src="cover.jpg" alt="Calibration Log showing gauges with overdue, due soon and OK status">
+
+<h2>The question it answers</h2>
+<p>Not "was this micrometer calibrated?" but <strong>which of my gauges are overdue today?</strong> That is the question an auditor asks by asking for the record, and the question nobody can answer quickly from a binder, a spreadsheet on one machine, or a folder of PDFs.</p>
+
+<div class="card">
+<h2 style="margin-top:0">What it keeps, per gauge</h2>
+<ul>
+<li>ID, description, type, location, serial number</li>
+<li>Last calibration date and interval — the due date is computed from those two</li>
+<li>Status: overdue, due soon, or OK, against the alert window you set</li>
+<li>One certificate per gauge, as a PDF up to 3 MB or a photo</li>
+<li>CSV import and export, a printable record sheet with your shop name and signature lines, and a JSON backup</li>
+</ul>
+</div>
+
+<h2>Why offline is the point</h2>
+<p>The app does not request the internet permission, so the register cannot leave the phone. No account to create, no login at the machine, nothing to sync, nothing to leak. It works on a shop floor with no signal, which is where the tool usually gets checked.</p>
+
+<h2>What it deliberately does not do</h2>
+<div class="limits">
+<p>It does not send reminders, and it does not keep a history of past calibrations. It keeps the last calibration and one certificate per gauge, and nothing older. If you need notifications or a full audit trail of as-found readings over years, this is the wrong tool, and a spreadsheet or a laboratory system will serve you better.</p>
+</div>
+
+<h2>Price</h2>
+<p><strong>$79 once.</strong> No subscription, no per-seat pricing, no upsell. Seven-day refund window.</p>
+<a class="cta" href="https://payhip.com/b/XY973">Buy on Payhip</a>
+
+<div class="tpl">
+<p style="margin:0"><strong>Free:</strong> the same register as an Excel template, with the due dates calculated and overdue in red. <a href="/template">Calibration log template (Excel)</a>, no email needed.</p>
+</div>
+
+<footer>
+Calibration Log — an Android app for small machine shops and inspection benches. Questions: reply to the address on the Payhip listing.
+</footer>
+</div>
+</body>
+</html>
