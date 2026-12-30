@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calibration due date calculator</title>
+<meta name="description" content="Work out when a gauge or measuring tool is next due for calibration from its last calibration date and interval, and see how many days are left or how far overdue it is.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<style>
+body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#0f172a;background:#f8fafc}
+main{max-width:720px;margin:0 auto;padding:40px 20px 64px}
+h1{font-size:1.9rem;line-height:1.2;margin:0 0 8px}
+p.lede{color:#475569;margin:0 0 28px}
+form{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:22px}
+label{display:block;font-weight:600;margin:14px 0 6px}
+input{width:100%;box-sizing:border-box;padding:10px 12px;font:inherit;border:1px solid #cbd5e1;border-radius:10px;background:#fff;color:inherit}
+.row{display:flex;gap:14px;flex-wrap:wrap}
+.row>div{flex:1 1 180px}
+button{margin-top:18px;padding:12px 18px;font:inherit;font-weight:600;color:#fff;background:#0f172a;border:0;border-radius:10px;cursor:pointer}
+#out{margin-top:20px;padding:16px;border-radius:12px;background:#f1f5f9;display:none}
+#out.show{display:block}
+#status{font-weight:700;font-size:1.15rem;margin-bottom:6px}
+.ok{color:#15803d}.soon{color:#b45309}.late{color:#b91c1c}
+.note{margin-top:28px;color:#475569;font-size:.95rem}
+a{color:#1d4ed8}
+</style>
+</head>
+<body>
+<main>
+<h1>Calibration due date calculator</h1>
+<p class="lede">Enter the last calibration date and the interval, and this works out the next due date and how many days are left. It is the same sum a calibration register does for every gauge in the shop.</p>
+<form id="f">
+<div class="row">
+<div><label for="last">Last calibration date</label><input id="last" type="date" required></div>
+<div><label for="months">Interval (months)</label><input id="months" type="number" min="1" max="120" value="12" required></div>
+<div><label for="alert">Alert window (days)</label><input id="alert" type="number" min="0" max="365" value="30" required></div>
+</div>
+<button type="submit">Work out the due date</button>
+<div id="out"><div id="status"></div><div id="detail"></div></div>
+</form>
+<p class="note">The due date is the last calibration date plus the interval in months, kept on the same day of the month; a 31st rolls back to the last day of a shorter month. Overdue means the due date has passed. Due soon means it falls inside the alert window you set.</p>
+<p class="note"><a href="/">Calibration Log</a> is an offline Android app that keeps this for every gauge in a small shop: last calibration, interval, computed due date, status, and one certificate per gauge. There is also a <a href="/template">free Excel version</a> of the same register.</p>
+</main>
+<script>
+function addMonths(d,m){
+  var day=d.getDate();
+  var r=new Date(d.getTime());
+  r.setDate(1);
+  r.setMonth(r.getMonth()+m);
+  var lastDay=new Date(r.getFullYear(),r.getMonth()+1,0).getDate();
+  r.setDate(Math.min(day,lastDay));
+  return r;
+}
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  var v=document.getElementById('last').value;
+  if(!v){return;}
+  var p=v.split('-');
+  var last=new Date(Number(p[0]),Number(p[1])-1,Number(p[2]));
+  var m=parseInt(document.getElementById('months').value,10)||12;
+  var alert=parseInt(document.getElementById('alert').value,10)||0;
+  var due=addMonths(last,m);
+  var today=new Date();
+  today.setHours(0,0,0,0);
+  var days=Math.round((due-today)/86400000);
+  var fmt=due.toLocaleDateString('en-GB',{year:'numeric',month:'short',day:'numeric'});
+  var st=document.getElementById('status');
+  var detail=document.getElementById('detail');
+  document.getElementById('out').classList.add('show');
+  if(days<0){st.className='late';st.textContent='Overdue';detail.textContent='Due '+fmt+', '+Math.abs(days)+' days ago.';}
+  else if(days<=alert){st.className='soon';st.textContent='Due soon';detail.textContent='Due '+fmt+', '+days+' days left, inside the '+alert+' day alert window.';}
+  else{st.className='ok';st.textContent='OK';detail.textContent='Due '+fmt+', '+days+' days left.';}
+});
+</script>
+</body>
+</html>
