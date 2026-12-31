@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to make a calibration log for a small shop</title>
+<meta name="description" content="List the tools first, then the interval, then the due date, then one certificate per tool. A step by step for a shop that has certificates in a drawer and no register.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<style>
+body{margin:0;font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#0f172a;background:#f8fafc}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+a{color:#1d4ed8}
+h1{font-size:1.9rem;line-height:1.2;margin:0 0 10px}
+h2{font-size:1.2rem;margin:34px 0 8px}
+p{margin:0 0 14px}
+ul{margin:0 0 16px;padding-left:22px}
+li{margin:0 0 8px}
+.lede{color:#475569;margin-bottom:26px}
+.cta{margin-top:36px;padding:18px;border:1px solid #e2e8f0;border-radius:12px;background:#fff}
+.cta p{margin:0 0 8px}
+.small{color:#475569;font-size:.93rem}
+nav.top{margin-bottom:18px;font-size:.93rem}
+</style>
+</head>
+<body>
+<main>
+<nav class="top"><a href="/">Calibration Log</a> · <a href="/calculator.html">Due date calculator</a> · <a href="/template">Free Excel template</a></nav>
+<h1>How to make a calibration log for a small shop</h1>
+<p class="lede">Most shops do not fail a calibration audit because a gauge is out of date. They fail because nobody can produce the record of it while the auditor is standing there. A calibration log is that record, and it is smaller than it sounds: one row per measuring tool, six fields, and the certificate filed behind the row.</p>
+
+<h2>1. List the tools before you design anything</h2>
+<p>Walk the shop with a clipboard and write down every instrument used to accept a part. Calipers, outside and inside micrometers, depth mics, height gauges, bore gauges, pin and thread gauges, gauge blocks, dial and test indicators, torque wrenches, radius gauges, surface plates, and the hardness tester if you have one.</p>
+<p>Then add the two lists people forget. The tools on the QC bench and in the office, and the tools nobody has touched in a year. An auditor will open the rack and find the second list, and an uncalibrated tool sitting in the rack is a finding whether or not anyone used it.</p>
+<p>A shop of five to thirty people usually lands between twenty and sixty items. If your first list is under ten, you have missed some.</p>
+
+<h2>2. Decide what one row holds</h2>
+<p>Six fields are enough to start:</p>
+<ul>
+<li><strong>ID</strong> that is also on the tool, on a label or an engraving. CAL-027 is better than a description, because it is what you will say out loud.</li>
+<li><strong>Description and type</strong>, specific enough to tell two similar tools apart: 0-6" digital caliper, Mitutoyo 500-196-30.</li>
+<li><strong>Location</strong>: bench, cell, or the person who signs for it.</li>
+<li><strong>Last calibration date</strong>, copied from the certificate, not from memory.</li>
+<li><strong>Interval</strong> in months.</li>
+<li><strong>The certificate</strong> for that calibration.</li>
+</ul>
+<p>Serial number and the calibration supplier are worth adding once the list exists. They are not worth delaying the list for.</p>
+
+<h2>3. Set the interval per tool, and write down the reason</h2>
+<p>One interval for the whole shop is the most common mistake, because it is easy to defend in a meeting and impossible to defend in an audit. A caliper used every shift and a height gauge that comes out twice a year are not the same risk. If you have no history yet, twelve months for hand tools in normal use and six months for daily production tools, shop references and anything living in coolant or dust is a starting scheme you can explain. <a href="/calibration-interval.html">How to pick the interval</a> goes through what actually drives the number.</p>
+
+<h2>4. Compute the due date in a formula, not in your head</h2>
+<p>The next due date is the last calibration date plus the interval. Every register has one row where somebody did that arithmetic mentally and got it wrong, and that row is the one that goes quietly overdue. Put it in a formula on day one, whether that is a spreadsheet column or <a href="/calculator.html">the due date calculator</a>.</p>
+
+<h2>5. File the certificate behind the row</h2>
+<p>The certificate is the part of the record the auditor actually reads. Keep one file per tool, named by the tool ID rather than by the calibration company's invoice number, and keep it with the row rather than in a folder called Certificates 2026.</p>
+<p>Where shops lose an audit is rarely a missing certificate. It is a certificate that exists somewhere and cannot be found in ten minutes. The test is simple: pick a tool at random, and see how long it takes to produce its certificate without asking anyone. <a href="/calibration-certificate.html">What a certificate has to contain</a> covers the fields that make one usable.</p>
+
+<h2>6. Set an alert window, and a moment to look at it</h2>
+<p>Each row should say one of three things: overdue, due soon, or OK. The window that decides "due soon" is your choice, and thirty days is the common one, because it is roughly how long a calibration house needs to turn a tool around.</p>
+<p>The second half of that is a fixed moment to look: Monday morning, or the first working day of the month. A register that nobody opens is a document, not a system, and the audit question is not whether you have a register but whether it was used.</p>
+
+<h2>7. Decide now what happens to an overdue tool</h2>
+<p>Label it, take it out of service, and record that you did. The decision is cheap when it is made in advance and expensive when it is made in the middle of a job with a customer waiting. An out-of-date gauge that stays in use is worse than no gauge at all, because it produces numbers people trust.</p>
+
+<h2>8. Update the row when the certificate arrives, not at the end of the month</h2>
+<p>One habit keeps the whole thing alive: certificate in hand, row updated the same day, certificate filed with it. Everything else in this page is arrangement. That habit is the system.</p>
+
+<h2>Spreadsheet, app, or paper</h2>
+<p>A spreadsheet is genuinely fine for twenty tools and one person who maintains it. It stops being fine when the certificates live somewhere else, when more than one person edits it, or when the file is only on one machine and the shop floor is not where that machine is. Paper fails on the two things it cannot do: arithmetic and search.</p>
+<p>Whatever you use, the register is only as good as the last time someone updated it.</p>
+
+<div class="cta">
+<p><strong>Start with a working file:</strong> <a href="/template">the free Excel calibration log template</a> has the fields above, the due dates calculated, and overdue rows in red. No email, no sign-up.</p>
+<p><strong>Or keep it on the phone:</strong> <a href="https://payhip.com/b/XY973">Calibration Log</a> is an offline Android app that holds every gauge, its last calibration, its interval, the computed due date and one certificate per gauge, for $50 once. It does not request the internet permission, so the register stays on the phone in the shop.</p>
+<p class="small">Related: <a href="/calibration-interval.html">how often to calibrate</a> · <a href="/calibration-certificate.html">what a certificate has to contain</a> · <a href="/iso-9001-calibration-records.html">what ISO 9001 requires</a></p>
+</div>
+</main>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "1f0a24f65a0746f2835d4688bfdd7ee9"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
