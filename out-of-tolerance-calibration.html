@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What to do when a gauge comes back out of tolerance</title>
+<meta name="description" content="The certificate says out of tolerance and the real question is what the tool measured while it was drifting. The order an auditor expects, and the record that answers it.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<style>
+body{margin:0;font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#0f172a;background:#f8fafc}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+a{color:#1d4ed8}
+h1{font-size:1.9rem;line-height:1.2;margin:0 0 10px}
+h2{font-size:1.2rem;margin:34px 0 8px}
+p{margin:0 0 14px}
+ul{margin:0 0 16px;padding-left:22px}
+li{margin:0 0 8px}
+.lede{color:#475569;margin-bottom:26px}
+.cta{margin-top:36px;padding:18px;border:1px solid #e2e8f0;border-radius:12px;background:#fff}
+.cta p{margin:0 0 8px}
+.small{color:#475569;font-size:.93rem}
+nav.top{margin-bottom:18px;font-size:.93rem}
+</style>
+</head>
+<body>
+<main>
+<nav class="top"><a href="/">Calibration Log</a> · <a href="/calculator.html">Due date calculator</a> · <a href="/how-to-make-a-calibration-log.html">How to make a calibration log</a> · <a href="/calibration-interval.html">How often to calibrate</a></nav>
+<h1>What to do when a gauge comes back out of tolerance</h1>
+<p class="lede">The certificate comes back marked out of tolerance and the tool is the easy part. The hard question is what that tool measured while it was drifting, and whether anything that left the shop is affected. The order below is what an auditor expects to see, and it is also the order that keeps the answer short.</p>
+
+<h2>1. Take it out of service today</h2>
+<p>Not at the end of the job. Label it, take it off the bench and put it somewhere it cannot be picked up again by accident. A gauge that is known to be out and still in use is the finding that turns a small problem into a serious one, because every measurement after that point is now in question and you knew about it.</p>
+
+<h2>2. Read the certificate properly</h2>
+<p>Two numbers matter and they are not the same number. <strong>As found</strong> is what the tool was doing when it arrived, and that is the size of the drift. <strong>As left</strong> is what it does now, after adjustment. A tool that was 0.004 mm out and came back adjusted is usable again, but the 0.004 mm is what you have to chase through your records.</p>
+<p>If the certificate gives no as-found values, ask the lab for them. A pass or fail page tells you nothing about how far out it was, and without that you cannot do step three.</p>
+
+<h2>3. Work out what it measured while it was drifting</h2>
+<p>The window runs from the last calibration that you can trust to the day the tool came out of service. In practice that is the date on the previous certificate, not the date you noticed something was wrong.</p>
+<p>Pull the jobs in that window that used this tool. If your records cannot tell you which jobs those were, that is the finding: the register has to connect a tool to the work it measured, or this question cannot be answered at all.</p>
+
+<h2>4. Decide whether the parts are affected, and write the decision down</h2>
+<p>Compare the as-found drift against the tolerance on the features the tool measured. If the tool was 0.002 mm out and the tolerance is 0.05 mm, the parts are almost certainly fine and you can say why. If the drift is a meaningful share of the tolerance, or the tolerance is tight, the parts need checking, and that is a decision with a cost attached.</p>
+<p>Either way it gets written down: which jobs, which dimension, how far out the tool was, and what you concluded. "We checked and it was fine" is not a record. "Drift 0.002 mm against a 0.05 mm tolerance on 14 parts from job 1187, no impact" is.</p>
+
+<h2>5. Tell the customer if the assessment says the parts could be affected</h2>
+<p>Not every out-of-tolerance tool needs a customer conversation, and calling every customer about every finding trains people to ignore you. When the assessment says shipped parts might be out of specification, though, say it early. Every customer with a quality system has a clause for this, and the version where you raise it yourself is a different conversation from the one where they find it.</p>
+
+<h2>6. Change the interval, and record why</h2>
+<p>A tool that has come back out of tolerance is the best evidence you will ever have that its interval is too long. Shorten it, write the new interval in the register, and note the reason next to it. This is the single thing that makes an interval scheme defensible: not that the intervals are right, but that they move when the evidence says they should. <a href="/calibration-interval.html">How to pick the interval</a> covers the rest of the reasoning.</p>
+
+<h2>7. Keep the whole thing on the tool's row</h2>
+<p>One place, attached to the tool: the certificate with the as-found values, the list of jobs in the window, the impact decision, the customer notification if there was one, and the new interval. That is the package an auditor asks for, and assembling it later from three systems is how a two-day answer becomes a two-week one. <a href="/how-to-make-a-calibration-log.html">How to make a calibration log</a> sets up the rows in the first place.</p>
+
+<h2>The mistake that shows up in audits</h2>
+<p>Most shops do the first two steps well. The tool is sent out, the certificate comes back, the tool is adjusted or replaced, and life continues. Steps three and four are the ones that get skipped, because they take an afternoon and nobody asks for them until the day somebody does. The question is always the same: what did you do about the work measured with that tool? Having no answer is treated far more harshly than having a small problem you found and handled.</p>
+
+<h2>If you have no history yet</h2>
+<p>Start with what you have. The previous certificate gives you a date, the job sheets or the machine log give you the window, and the tolerance is on the drawing. It is slower than having a register, and it is still better than saying you did not look.</p>
+
+<div class="cta">
+<p><strong>Keep the record with the tool:</strong> <a href="https://payhip.com/b/XY973">Calibration Log</a> holds each gauge with its last calibration, its interval, the computed due date and one certificate per gauge, on an offline Android phone, $50 once.</p>
+<p><strong>Free:</strong> <a href="/template">the same register as an Excel template</a>, with the due dates calculated, and <a href="/calculator.html">a due date calculator</a> for a single tool.</p>
+<p class="small">Related: <a href="/calibration-certificate.html">what a certificate has to contain</a> · <a href="/iso-9001-calibration-records.html">what ISO 9001 requires</a> · <a href="/how-to-make-a-calibration-log.html">how to make a calibration log</a></p>
+</div>
+</main>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "1f0a24f65a0746f2835d4688bfdd7ee9"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
