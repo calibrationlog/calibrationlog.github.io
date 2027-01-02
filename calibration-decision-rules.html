@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guard bands and decision rules: when a reading is inside tolerance</title>
+<meta name="description" content="A reading inside the tolerance limits can still belong to an out-of-tolerance part. Simple acceptance, guard bands, the risk in numbers, and how to write the rule down.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<style>
+body{margin:0;font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#0f172a;background:#f8fafc}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+a{color:#1d4ed8}
+h1{font-size:1.9rem;line-height:1.2;margin:0 0 10px}
+h2{font-size:1.2rem;margin:34px 0 8px}
+p{margin:0 0 14px}
+ul{margin:0 0 16px;padding-left:22px}
+li{margin:0 0 8px}
+.lede{color:#475569;margin-bottom:26px}
+.cta{margin-top:36px;padding:18px;border:1px solid #e2e8f0;border-radius:12px;background:#fff}
+.cta p{margin:0 0 8px}
+.small{color:#475569;font-size:.93rem}
+nav.top{margin-bottom:18px;font-size:.93rem}
+</style>
+</head>
+<body>
+<main>
+<nav class="top"><a href="/">Calibration Log</a> · <a href="/calculator.html">Due date calculator</a> · <a href="/how-to-make-a-calibration-log.html">How to make a calibration log</a> · <a href="/calibration-interval.html">How often to calibrate</a> · <a href="/out-of-tolerance-calibration.html">Out of tolerance</a></nav>
+<h1>When a reading is inside tolerance but close to the edge</h1>
+<p class="lede">A gauge can read inside the limits and the part can still be out. The gap between the two is not a measurement problem, it is a decision that has to be made on purpose, before anyone sees the reading.</p>
+
+<h2>A pass is a decision, not a measurement</h2>
+<p>The micrometer reads 25.003 mm and the drawing says 25.000 ±0.004. The reading is inside the limits. But the drawing is not asking about the reading, it is asking about the part, and the part's true size sits somewhere in a band around that reading the width of the measurement uncertainty. Whether 25.003 counts as a pass depends on a rule you chose earlier, not on the number on the screen.</p>
+
+<h2>Simple acceptance</h2>
+<p>The simplest rule, and the one most shops use without ever naming it: anything inside the limits passes. In the standards this is called simple acceptance, and it is written as a guard band of zero, w = 0 (ILAC-G8 covers the decision rules and the wording). It has a price. Near the limit, a few parts that pass are actually out, and a few that fail are actually good. That is the shared risk, and it is a reasonable trade when the uncertainty is small next to the tolerance.</p>
+
+<h2>Guard banding</h2>
+<p>The alternative is to move the limits inward by the uncertainty, usually the expanded uncertainty U at k = 2 that is printed on the certificate, and accept only what is inside that inner limit. An upper limit of 25.004 mm with U = 0.0015 mm becomes 25.0025 mm. A reading of 25.003 mm is then not an unqualified pass. It is inside the drawing but not inside what you can prove, and most labs report that as a conditional pass, or as "conforms, decision rule w = U". The wording matters, because it is what the customer and the auditor read.</p>
+
+<h2>How big the risk actually is</h2>
+<p>Take that reading: 25.003 mm against a limit of 25.004 mm, with U = 0.0015 mm at k = 2, so u = 0.00075 mm. The reading sits 0.001 mm inside the limit, which is 1.33 standard uncertainties. For a normal distribution, the chance that the true value is beyond the limit is about 9%. Nine parts in a hundred reading like this one are out.</p>
+<p>Under simple acceptance you pass it anyway. That is the whole point of having a rule: the rule decides, not the probability. But it is worth knowing the size of what you accepted.</p>
+<p>Three assumptions keep that number honest. The uncertainty budget has to be complete, including resolution, repeatability and temperature where they matter. The errors have to be roughly normal. And the reading must not carry an uncorrected bias. If any of those fails, the 9% is wrong too, and the honest statement is that the risk is not known rather than that it is small.</p>
+
+<h2>The test uncertainty ratio</h2>
+<p>A common rule of thumb is that the measurement uncertainty should be no more than a quarter of the tolerance being checked. At that ratio the uncertainty is small enough that simple acceptance is defensible for ordinary work, and below it, guard banding or a better instrument is the honest choice. The ratio is a rule of thumb and not a standard requirement, and customers differ: some put a minimum ratio into their supplier requirements, so read the one you were given.</p>
+
+<h2>Decide once, write it down</h2>
+<p>The rule has to be chosen before the result is known, and applied to every reading the same way. Picking a guard band after a borderline reading comes back is the one thing that turns a defensible decision into a finding, because it looks like a result chosen to fit. Put the rule in the quality manual, state it on reports and certificates, and keep it the same across gauges and operators.</p>
+
+<h2>What it means on the bench</h2>
+<ul>
+<li>If you can, buy the uncertainty away. An instrument with U at a quarter of the tolerance ends the argument before it starts.</li>
+<li>If you cannot, guard band. It rejects a few good parts near the limit, and that is cheaper than shipping a bad one.</li>
+<li>Either way, an out-of-tolerance result starts the same review: what did this tool measure while it was drifting. <a href="/out-of-tolerance-calibration.html">That procedure is here</a>.</li>
+</ul>
+
+<div class="cta">
+<p><strong>Keep the record with the tool:</strong> <a href="https://payhip.com/b/XY973">Calibration Log</a> holds each gauge with its last calibration, its interval, the computed due date and one certificate per gauge, on an offline Android phone, $50 once.</p>
+<p><strong>Free:</strong> <a href="/template">the same register as an Excel template</a>, with the due dates calculated, and <a href="/calculator.html">a due date calculator</a> for a single tool.</p>
+<p class="small">Related: <a href="/calibration-certificate.html">what a certificate has to contain</a> · <a href="/calibration-interval.html">how often to calibrate</a> · <a href="/out-of-tolerance-calibration.html">what to do when a gauge comes back out of tolerance</a></p>
+</div>
+</main>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "1f0a24f65a0746f2835d4688bfdd7ee9"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
